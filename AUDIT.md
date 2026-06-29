@@ -1,24 +1,25 @@
-# AUDIT REPORT
+Refactoring Objectives
 
-## Issues Found
+The following improvements will be implemented during the refactoring process:
 
-1. Poor variable naming
-- Variables like d, arr were unclear
+* Rename unclear variables with descriptive names.
+* Split large functions into single-responsibility functions.
+* Implement MVC architecture.
+* Move configuration values to .env.
+* Centralize constants.
+* Add meaningful inline comments explaining why logic exists.
+* Improve readability and maintainability while preserving existing API behavior.
 
-2. Large monolithic function
-- One function handled validation, saving, and response formatting
+⸻
 
-3. No folder structure
-- Entire codebase was in a single file
+Expected Outcome
 
-4. Hardcoded values
-- Port number and configs hardcoded
+After refactoring, the application will:
 
-5. No comments
-- No explanation of logic
+* Follow the MVC design pattern.
+* Use descriptive variable and function names.
+* Separate responsibilities clearly.
+* Store configuration using environment variables.
+* Be easier to understand, maintain, and extend.
+* Continue to provide the same functionality and API endpoints as the original implementation.
 
-6. Mixed responsibilities
-- Routes handled business logic
-
-7. No separation of concerns
-- No MVC pattern
